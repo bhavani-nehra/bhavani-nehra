@@ -60,3 +60,11 @@ I work across the stack, from interfaces to APIs and database-backed application
   <source media="(prefers-color-scheme: light)" srcset="./assets/toolkit-light.svg">
   <img alt="Interface: React, Next.js, Flutter, JavaScript, CSS. Application: Node.js, REST APIs, authentication. Data: MongoDB, Mongoose, Firebase." src="./assets/toolkit-light.svg" width="100%">
 </picture>
+
+## Contribution trail
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhavani-nehra/bhavani-nehra/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhavani-nehra/bhavani-nehra/output/github-snake-light.svg">
+  <img alt="Animated snake consuming GitHub contributions" src="https://raw.githubusercontent.com/bhavani-nehra/bhavani-nehra/output/github-snake-light.svg" width="100%">
+</picture>
